@@ -1,0 +1,7 @@
+pre-commit:
+  parallel: true
+  commands:
+    lint:
+      run: npx eslint .
+    format:
+      run: npx prettier --check .
